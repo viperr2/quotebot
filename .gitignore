@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+database.db
+
+.venv/
+venv/
+
+.idea/
+.vscode/
